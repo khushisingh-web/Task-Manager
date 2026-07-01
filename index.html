@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <h1>DOM Explorer</h1>
+
+      <button id="themeBtn">Dark Mode</button>
+    </nav>
+    <section class="task-form">
+      <h2>Create Task</h2>
+
+      <form id="taskForm">
+        <input type="text" id="taskInput" placeholder="Enter Task" />
+
+        <select id="category">
+          <option>Study</option>
+          <option>Work</option>
+          <option>Personal</option>
+        </select>
+
+        <button type="submit">Add Task</button>
+      </form>
+    </section>
+
+    <section>
+      <h2 id="task-list">Task List</h2>
+
+      <div id="taskContainer"></div>
+    </section>
+
+    <section class="pipeline">
+      <h2> Rendering Pipeline</h2>
+
+      <div class="flow">
+        <div>HTML</div>
+
+        <span>⬇</span>
+
+        <div>Parsing</div>
+
+        <span>⬇</span>
+
+        <div>Tokenization</div>
+
+        <span>⬇</span>
+
+        <div>DOM Tree</div>
+
+        <span>⬇</span>
+
+        <div>CSSOM Tree</div>
+
+        <span>⬇</span>
+
+        <div>Render Tree</div>
+      </div>
+    </section>
+    <section>
+      <h2>Event Bubbling & Capturing</h2>
+
+      <div class="grandparent">
+        Grandparent
+
+        <div class="parent">
+          Parent
+
+          <button class="child">Child Button</button>
+        </div>
+      </div>
+    </section>
+  </body>
+  <script src="script.js"></script>
+</html>
